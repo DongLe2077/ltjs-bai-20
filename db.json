@@ -1,0 +1,19 @@
+{
+  "posts": [
+    {
+      "id": "e0a4",
+      "name": "123123dd",
+      "price": 1233123
+    },
+    {
+      "id": "dc80",
+      "name": "laptop văn phòng",
+      "price": 8990000
+    },
+    {
+      "id": "cc67",
+      "name": "pc văn phòng",
+      "price": 1000000
+    }
+  ]
+}
